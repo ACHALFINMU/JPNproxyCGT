@@ -1,0 +1,15 @@
+# =========================================================
+#  JPNproxyCGT - UID WHITELIST
+#  Repo  : github.com/ACHALFINMU/JPNproxyCGT (branch main)
+#  File  : uids.txt (letakkan di root repo)
+#  Isi   : satu UID Growtopia per baris (angka saja).
+#
+#  - UID yang TIDAK ada di file ini tidak bisa memakai script
+#  - Setelah diubah, user tinggal ketik /auth di game untuk coba lagi
+#  - Baris diawali # = komentar
+#
+#  Contoh:
+#  123456
+#  789012
+#
+#  Masukkan UID kamu & user kamu di bawah ini:
